@@ -1,0 +1,13 @@
+{
+  "name": "Chrome Siren Finds",
+  "short_name": "CS Finds",
+  "description": "Finds from Sienna, Mara, Jax and Lola — AI-generated characters.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#0b0709",
+  "theme_color": "#0b0709",
+  "icons": [
+    { "src": "images/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "images/apple-touch-icon.png", "sizes": "180x180", "type": "image/png" }
+  ]
+}

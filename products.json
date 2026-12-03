@@ -1,0 +1,24 @@
+{
+  "site": {
+    "title": "Chrome Siren Finds",
+    "tagline": "Everything we've shown you.",
+    "handle": "chrome_siren",
+    "instagram": "https://www.instagram.com/chrome_siren/",
+    "tiktok": "https://www.tiktok.com/@chrome_siren",
+    "canonical": "https://checkyourface13.github.io/chrome-siren-finds/",
+    "affiliate_tag": "chromesiren-20"
+  },
+  "products": [
+    {
+      "id": "biodance-bio-collagen-mask",
+      "name": "BIODANCE Bio-Collagen Real Deep Mask",
+      "note": "Leave it on, peel it off, and the skin looks this dewy.",
+      "price": "$13.99",
+      "price_checked": "2026-12-02",
+      "asin": "B0B2RM68G2",
+      "image": "images/biodance-bio-collagen-mask.jpg",
+      "image_webp": "images/biodance-bio-collagen-mask.webp",
+      "posted": "2026-12-02"
+    }
+  ]
+}
