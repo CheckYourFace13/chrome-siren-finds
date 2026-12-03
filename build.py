@@ -269,6 +269,31 @@ footer a { color: #d7c6ce; text-underline-offset: 2px; }
 """
 
 
+def pack_section() -> str:
+    """Free prompt pack section (reads prompt-pack.txt)."""
+    f = ROOT / "prompt-pack.txt"
+    if not f.exists():
+        return ""
+    txt = f.read_text(encoding="utf-8")
+    blocks = re.split(r"\n(?=PROMPT 0\d - |BONUS - )", txt)
+    items = []
+    for b in blocks[1:]:
+        head, _, body = b.strip().partition("\n")
+        items.append(
+            "<details style=\"margin:10px 0\"><summary style=\"cursor:pointer;font-weight:600\">"
+            + escape(head) + "</summary><p style=\"white-space:pre-wrap;margin:8px 0\">"
+            + escape(body.split("\n\n")[0].strip()) + "</p></details>"
+        )
+    return (
+        '<section id="prompt-pack" class="card" style="padding:18px 18px 20px;margin-bottom:28px">'
+        '<h2>Free: Christmas Glam Prompt Pack</h2>'
+        '<p class="note">Six copy-paste image prompts from Chrome Siren. Comment SIREN on our post, or grab them here.</p>'
+        + "".join(items) +
+        '<p><a class="chip" href="prompt-pack.txt" download>Download prompt-pack.txt</a></p>'
+        '<p class="legal">All Chrome Siren images are AI-generated.</p></section>'
+    )
+
+
 def render(catalog: dict) -> str:
     site = catalog["site"]
     products = catalog["products"]
@@ -324,6 +349,7 @@ def render(catalog: dict) -> str:
     </header>
     <hr class="rule">
     <main>
+{pack_section()}
 {cards}
     </main>
     <footer>
