@@ -13,7 +13,7 @@
       "id": "medicube-zero-pore-pads",
       "name": "medicube Zero Pore Pads",
       "note": "Swipe one on and skin looks smoother.",
-      "price": "$python3 add_product.py   --name \"medicube Zero Pore Pads\"   --note \"Swipe one on and skin looks smoother.\"   --price \"$13.23\"   --asin B09V7Z4TJG   --image /workspace/chrome-siren/growth/c16-medicube-pads/cover.jpg   --posted 2026-12-04   --publish3.23",
+      "price": "$13.23",
       "price_checked": "2026-12-04",
       "asin": "B09V7Z4TJG",
       "image": "images/medicube-zero-pore-pads.jpg",
