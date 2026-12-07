@@ -10,6 +10,17 @@
   },
   "products": [
     {
+      "id": "sol-de-janeiro-cheirosa-62",
+      "name": "Sol de Janeiro Cheirosa \u201962",
+      "note": "A pistachio and salted-caramel perfume mist that smells like a warm vacation.",
+      "price": "$9.25",
+      "price_checked": "2026-12-06",
+      "asin": "B09X3HB2BR",
+      "image": "images/sol-de-janeiro-cheirosa-62.jpg",
+      "image_webp": "images/sol-de-janeiro-cheirosa-62.webp",
+      "posted": "2026-12-06"
+    },
+    {
       "id": "medicube-zero-pore-pads",
       "name": "medicube Zero Pore Pads",
       "note": "Swipe one on and skin looks smoother.",
